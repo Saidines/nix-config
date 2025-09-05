@@ -88,6 +88,7 @@ services.xserver.windowManager.i3.enable = true;
     i3
     gedit
     chromium
+    tmux
     ];
   };
 
