@@ -86,6 +86,7 @@ services.xserver.windowManager.i3.enable = true;
     packages = with pkgs; [
     #  thunderbird
     i3
+    gedit
     ];
   };
 
