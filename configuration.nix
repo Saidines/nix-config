@@ -87,6 +87,7 @@ services.xserver.windowManager.i3.enable = true;
     #  thunderbird
     i3
     gedit
+    chromium
     ];
   };
 
